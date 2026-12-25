@@ -18,10 +18,12 @@ Why is this feature needed?
 
 - [ ] Added unit tests for the new feature
 
-Add additional feature specific criteria here
+Add additional feature specific criteria here.
 
 ## Technical Notes
 
 Optional implementation details.
 
 ## Screenshots
+
+Add screenshots if applicable.
